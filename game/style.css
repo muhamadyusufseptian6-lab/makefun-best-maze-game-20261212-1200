@@ -1,0 +1,16 @@
+/* Tidewarden's Chart — page shell: one centred chart table, nothing else. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #07181d; }
+body {
+  display: grid; place-items: center; min-height: 100vh; padding: 0;
+  background:
+    radial-gradient(1100px 620px at 50% 38%, #12333b 0%, #0a2129 55%, #051318 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { width: min(1280px, 100%); }
+#game {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 1px rgba(201, 162, 75, .35);
+  cursor: crosshair; touch-action: manipulation;
+}
+#fallback { color: #9fc3c9; text-align: center; font-size: 14px; margin: 10px 4px 0; }
